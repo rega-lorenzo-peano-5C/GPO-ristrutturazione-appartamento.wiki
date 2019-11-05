@@ -1,0 +1,68 @@
+_**Descrizione del Progetto**_
+
+Il progetto nasce per adattare il mio appartamento al mio stile, ovvero quello moderno. L'appartamento ideale dovrebbe avere come colore principale l'arancione e il giallo.
+
+_**Cosa mi aspetto**_
+
+Appartamento moderno;
+Cucina moderna con tavoli di vetro;
+Ampliamento del bagno, del salotto e delle camere da letto;
+
+_**Obiettivi**_
+
+Open-Space (fusione cucina + soggiorno)
+Cucina moderna e salotto moderno;
+Stanza privata modernizzata con mobili moderni
+4 Camere da Letto moderno;
+1 Bagno che può ospitare lavatrice, un lavandino, un bidet, un gabinetto, una doccia, un asciugatrice;
+1 Stanza per le feste;
+Utilizzare il nero per i mobili;
+Armadi per le stanze da letto;
+Mobili e tavoli per la stanza delle feste;
+Creare delle camera da letto, che verranno utilizzate per gli ospiti e familiari;
+Creare una stanza per le feste;
+La cucina deve essere modernizzata e colorata;
+
+_**Attori Principali (STAKEHOLDERs)**_
+Cliente -> Rega Lorenzo;
+Progettatore-> Mario Rossi;
+Architetto-> Carlo verdi;
+Comune della Città -> Torino;
+Permessi per la ristrutturazione -> Comune di Torino;
+Finanziatori -> Parenti, Banca, Rega Lorenzo;
+Azienda Immobiliare -> Ikea,asta del mobile;
+Azienda Edile -> Massimo Edilizia;
+Disturbati-> Vicini
+
+_**Ambito di progetto**_
+
+E' delimitato:
+a Nord: Corso Vittorio (quartiere 1) e Corso Emanuele (quartiere 2);
+
+a Ovest: Via Mughetti (quartiere 3) e Via Primule (quartiere 4);
+
+a Sud: Via Sole (quartiere 4) e Via Luna (quartiere 5);
+
+a Est: Via Redduzzi (quartiere 6) e Via Leinito (quartiere 7);
+
+Per iniziare il progetto, ci sono diverse cose da acquisire o rispettare come:
+
+Permessi per la ristrutturazione;
+Planimetria dell'appartamento;
+Chiedere il prestito alla banca;
+Pagare l'architetto e l'azienda edile;
+Il prodotto finale dovrà essere un appartamento conforme ai miei gusti. Dovrà essere in stile moderno. Il colore principale sarà l'arancione e dovrà avere stanze per gli ospiti e per le feste. Dovrà avere spazi personali ad esempio la mia stanza personale moderna.
+
+Esclusioni, presupposti e vincoli
+
+La ristrutturazione dovrà essere finita entro un mese.
+L'azienda edile deve avere dipendenti: idraulici esperti, elettricisti esperti e personale esperti per facilitare il lavoro;
+L'azienda edile si farà carico delle spese per il colore delle pareti e del pavimento;
+Il consulente esperto dell'ikea si occuperà di trovare i mobili adatti al mio stile per l'arredamento e i mobili verranno pagati da Samuele Giovara;
+In caso di modifiche non scritte nel contratto, Samuele Giovara finanzierà le modifiche.
+
+_**Analisi dei rischi**_
+
+_**Piano logico temporale**_
+
+**_Piano dei costi_**
