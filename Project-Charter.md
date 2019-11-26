@@ -78,8 +78,8 @@ Esclusioni, presupposti e vincoli
 La ristrutturazione dovrà essere finita entro un mese.
 L'azienda edile deve avere dipendenti: idraulici esperti, elettricisti esperti e personale esperti per facilitare il lavoro;
 L'azienda edile si farà carico delle spese per il colore delle pareti e del pavimento;
-Il consulente esperto dell'ikea si occuperà di trovare i mobili adatti al mio stile per l'arredamento e i mobili verranno pagati da Samuele Giovara;
-In caso di modifiche non scritte nel contratto, Samuele Giovara finanzierà le modifiche.
+Il consulente esperto dell'ikea si occuperà di trovare i mobili adatti al mio stile per l'arredamento e i mobili verranno pagati da Rega Lorenzo;
+In caso di modifiche non scritte nel contratto, Rega Lorenzo finanzierà le modifiche.
 
 # _**Analisi dei rischi**_
 1) sicuramente ci saranno cose a cui non ho pensato che possono poi fare lievitare i costi e allungare i tempi.
