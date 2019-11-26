@@ -92,4 +92,4 @@ In caso di modifiche non scritte nel contratto, Samuele Giovara finanzierà le m
 
 # _**Piano logico temporale**_
 
-# **_Piano dei costi_**
+
