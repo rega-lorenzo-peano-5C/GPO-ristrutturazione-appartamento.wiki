@@ -82,6 +82,13 @@ Il consulente esperto dell'ikea si occuperà di trovare i mobili adatti al mio s
 In caso di modifiche non scritte nel contratto, Samuele Giovara finanzierà le modifiche.
 
 # _**Analisi dei rischi**_
+1) sicuramente ci saranno cose a cui non ho pensato che possono poi fare lievitare i costi e allungare i tempi.
+
+2) possono esserci imprevisti, come danni all'appartamento o ai vicini che possono far lievitare i costi e allungare i tempi.
+
+3) Architetto, azienda edile, comune e/o condominio potrebbero non generare i vari lavori in tempi dovuti.
+
+4) La qualità' del lavoro potrebbe non essere soddisfacente e quindi l'appartamento potrebbe non essere cosi' accogliente.
 
 # _**Piano logico temporale**_
 
