@@ -16,29 +16,15 @@ Il progetto nasce per adattare il mio appartamento al mio stile, ovvero quello m
 
 # _**Obiettivi**_
 
-Open-Space (fusione cucina + soggiorno)
+- Open-Space (fusione cucina + soggiorno);
 
-Cucina moderna e salotto moderno;
+- Cucina moderna e salotto moderno;
 
-Stanza privata modernizzata con mobili moderni
+- Creare 3 Camere da Letto moderne;
 
-4 Camere da Letto moderno;
+- Creare 2 Bagni che possono ospitare lavatrice, un lavandino, un bidet, un gabinetto, una doccia;
 
-1 Bagno che può ospitare lavatrice, un lavandino, un bidet, un gabinetto, una doccia, un asciugatrice;
-
-1 Stanza per le feste;
-
-Utilizzare il nero per i mobili;
-
-Armadi per le stanze da letto;
-
-Mobili e tavoli per la stanza delle feste;
-
-Creare delle camera da letto, che verranno utilizzate per gli ospiti e familiari;
-
-Creare una stanza per le feste;
-
-La cucina deve essere modernizzata e colorata;
+- Creare 1 camera da letto, che verrà utilizzata per gli ospiti e familiari;
 
 # **Attori Principali (STAKEHOLDERs)**
 
@@ -73,18 +59,26 @@ a Est: Via Redduzzi (quartiere 6) e Via Leinito (quartiere 7);
 
 Per iniziare il progetto, ci sono diverse cose da acquisire o rispettare come:
 
-Permessi per la ristrutturazione;
-Planimetria dell'appartamento;
-Chiedere il prestito alla banca;
-Pagare l'architetto e l'azienda edile;
-Il prodotto finale dovrà essere un appartamento conforme ai miei gusti. Dovrà essere in stile moderno. Il colore principale sarà l'arancione e dovrà avere stanze per gli ospiti e per le feste. Dovrà avere spazi personali ad esempio la mia stanza personale moderna.
+- Permessi per la ristrutturazione;
+
+- Planimetria dell'appartamento;
+
+- Chiedere il prestito alla banca;
+
+- Pagare l'architetto e l'azienda edile;
+
+Il prodotto finale dovrà essere un appartamento conforme ai miei gusti. Dovrà essere in stile moderno. Il colore principale sarà l'arancione e dovrà avere stanze per gli ospiti e per le feste.
 
 Esclusioni, presupposti e vincoli
 
-La ristrutturazione dovrà essere finita entro un mese.
 L'azienda edile deve avere dipendenti: idraulici esperti, elettricisti esperti e personale esperti per facilitare il lavoro;
-L'azienda edile si farà carico delle spese per il colore delle pareti e del pavimento;
+L'azienda edile si farà carico delle spese per il colore delle pareti e del pavimento, dei costi di tutto il materiale utilizzato per la realizzazione della casa;
+
+Sarà necessario un consulente per avere consigli per l'immobiliare;
+Lorenzo Rega si occuperà di comprare i mobili adatti al mio stile per l'arredamento;
+
 Il consulente esperto dell'ikea si occuperà di trovare i mobili adatti al mio stile per l'arredamento e i mobili verranno pagati da Rega Lorenzo;
+
 In caso di modifiche non scritte nel contratto, Rega Lorenzo finanzierà le modifiche.
 
 # _**Analisi dei rischi**_
