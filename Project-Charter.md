@@ -99,7 +99,7 @@ In caso di modifiche non scritte nel contratto, Rega Lorenzo finanzierà le modi
 
 2- **Costo Modernizzazione della casa** -> 1000€
 
-3-** Costo azienda edile e immobiliare **-> 2000 ai 5000€
+3- ** Costo azienda edile e immobiliare ** -> 2000 ai 5000€
 
 4- **Costo stanza delle feste** -> 1500€
 
