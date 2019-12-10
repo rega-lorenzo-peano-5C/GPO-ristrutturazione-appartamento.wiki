@@ -81,6 +81,8 @@ Il consulente esperto dell'ikea si occuperà di trovare i mobili adatti al mio s
 
 In caso di modifiche non scritte nel contratto, Rega Lorenzo finanzierà le modifiche.
 
+![wbs](https://user-images.githubusercontent.com/56298421/70529093-085f0500-1b50-11ea-816f-79cc946df4ea.PNG)
+
 # _**Analisi dei rischi**_
 1) sicuramente ci saranno cose a cui non ho pensato che possono poi fare lievitare i costi e allungare i tempi.
 
