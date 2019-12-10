@@ -91,5 +91,7 @@ In caso di modifiche non scritte nel contratto, Rega Lorenzo finanzierà le modi
 4) La qualità' del lavoro potrebbe non essere soddisfacente e quindi l'appartamento potrebbe non essere cosi' accogliente.
 
 # _**Piano logico temporale**_
+![appartamento](https://user-images.githubusercontent.com/56298421/70527129-77862a80-1b4b-11ea-93d3-784d7376b5ab.PNG)
+
 
 
