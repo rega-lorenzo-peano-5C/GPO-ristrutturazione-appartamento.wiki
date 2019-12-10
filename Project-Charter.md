@@ -1,12 +1,18 @@
 # _**Descrizione del Progetto**_
 
-Il progetto nasce per adattare il mio appartamento al mio stile, ovvero quello moderno. L'appartamento ideale dovrebbe avere come colore principale l'arancione e il giallo.
+Il progetto nasce per adattare il mio appartamento al mio stile, ovvero quello moderno. L'appartamento ideale dovrebbe avere come colore principale l'arancione e il nero.
 
 # _**Cosa mi aspetto**_
 
-Appartamento moderno;
-Cucina moderna con tavoli di vetro;
-Ampliamento del bagno, del salotto e delle camere da letto;
+- Appartamento moderno;
+
+- Cucina moderna con tavoli di vetro;
+
+- poter avere posto per tutte le cose (abbastanza armadi);
+
+- ambienti luminosi;
+
+- camera per gli ospiti che possa anche funzionare come studio;
 
 # _**Obiettivi**_
 
