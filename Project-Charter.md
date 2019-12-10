@@ -94,6 +94,13 @@ In caso di modifiche non scritte nel contratto, Rega Lorenzo finanzierà le modi
 ![appartamento](https://user-images.githubusercontent.com/56298421/70527129-77862a80-1b4b-11ea-93d3-784d7376b5ab.PNG)
 
 # Piano dei costi
+1- Costo architetto-> 750€
+2- Costo Modernizzazione della casa -> 1000€
+3- Costo azienda edile e immobiliare -> 2000 ai 5000€
+4- Costo stanza delle feste -> 1500€
+5- Costo camere -> 1000€
+6- Costo salotto e cucina -> 1200€
+7- Costo mobili -> 1000/1500€
 
-
+La ristrutturazione deve essere terminata entro 6 mesi. In caso di modifiche non scritte nel contratto, Lorenzo Rega finanzierà le modifiche. La spesa massima è di 22.000€
 
